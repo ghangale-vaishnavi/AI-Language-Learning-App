@@ -1,0 +1,21 @@
+# Secrets (NEVER upload these)
+.env
+.streamlit/secrets.toml
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Your personal progress data
+data/progress.json
+data/progress.json.tmp
+data/progress.corrupt.json
+
+# VS Code / system files
+.vscode/
+.DS_Store
+Thumbs.db

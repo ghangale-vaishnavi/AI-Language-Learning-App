@@ -1,0 +1,12 @@
+# Dark navy + purple theme. This keeps every widget (dropdowns, inputs,
+# radio buttons) readable without fragile custom CSS.
+[theme]
+base = "dark"
+primaryColor = "#8B5CF6"
+backgroundColor = "#0B1026"
+secondaryBackgroundColor = "#131A3F"
+textColor = "#EEF0FF"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
