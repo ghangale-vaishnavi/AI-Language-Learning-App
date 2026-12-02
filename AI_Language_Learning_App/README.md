@@ -19,6 +19,11 @@ An AI-powered language learning web app built with **Python and Streamlit**. Cho
 
 ### Lessons Progress
 ![Learning Progress](./screenshots/lessons.png)
+## 📸 Application Screenshots
+
+### Lessons Page
+
+![Lessons Page](https://github.com/ghangale-vaishnavi/AI-Language-Learning-App/blob/main/AI_Language_Learning_App/lessons.png)
 
 ---
 
