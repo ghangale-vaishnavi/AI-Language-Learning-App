@@ -6,19 +6,19 @@ An AI-powered language learning web app built with **Python and Streamlit**. Cho
 !## 📸 Application Screenshots
 
 ### Home Page
-![Home Page](screenshots/home.png)
+![Home Page](./screenshots/home.png)
 
 ### Vocabulary
-![Vocabulary](screenshots/vocabulary.png)
+![Vocabulary](./screenshots/vocabulary.png)
 
 ### Quiz
-![Quiz](screenshots/quiz.png)
+![Quiz](./screenshots/quiz.png)
 
 ### Pronunciation
-![Pronunciation](screenshots/pronunciation.png)
+![Pronunciation](./screenshots/pronunciation.png)
 
 ### Lessons Progress
-![Learning Progress](screenshots/lessons.png)
+![Learning Progress](./screenshots/lessons.png)
 
 ---
 
