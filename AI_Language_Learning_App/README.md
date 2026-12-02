@@ -6,20 +6,16 @@ An AI-powered language learning web app built with **Python and Streamlit**. Cho
 !## 📸 Application Screenshots
 
 ### Home Page
-![Home Page](./screenshots/home.png)
+![Home Page](https://github.com/ghangale-vaishnavi/AI-Language-Learning-App/blob/main/AI_Language_Learning_App/home.png)
 
 ### Vocabulary
-![Vocabulary](./screenshots/vocabulary.png)
+![Vocabulary](https://github.com/ghangale-vaishnavi/AI-Language-Learning-App/blob/main/AI_Language_Learning_App/vocabulary.png)
 
 ### Quiz
-![Quiz](./screenshots/quiz.png)
+![Quiz](https://github.com/ghangale-vaishnavi/AI-Language-Learning-App/blob/main/AI_Language_Learning_App/quiz.png)
 
 ### Pronunciation
-![Pronunciation](./screenshots/pronunciation.png)
-
-### Lessons Progress
-![Learning Progress](./screenshots/lessons.png)
-## 📸 Application Screenshots
+![Pronounciation](https://github.com/ghangale-vaishnavi/AI-Language-Learning-App/blob/main/AI_Language_Learning_App/pronunciations.png)
 
 ### Lessons Page
 
